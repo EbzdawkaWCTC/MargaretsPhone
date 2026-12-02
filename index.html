@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Margaret's Phone</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="phone">
+    <header class="topbar" id="topbar" hidden>
+      <button class="home-btn" id="homeBtn" aria-label="Go back to the home screen">
+        <span aria-hidden="true">🏠</span> Home
+      </button>
+      <h1 class="screen-title" id="screenTitle"></h1>
+    </header>
+
+    <main id="app" tabindex="-1"></main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
